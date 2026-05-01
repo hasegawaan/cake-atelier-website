@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mi — White Cake Atelier</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">mi</div>
+    <ul class="nav-links">
+      <li><a href="#section-shiro" data-jp="シロ" data-en="SHIRO">シロ</a></li>
+      <li><a href="#section-caramel" data-jp="キャラメル" data-en="CARAMEL">キャラメル</a></li>
+      <li><a href="#section-sakura" data-jp="桜" data-en="SAKURA">桜</a></li>
+      <li><a href="#section-berry" data-jp="ベリー" data-en="BERRY">ベリー</a></li>
+      <li><a href="#section-collection" data-jp="コレクション" data-en="COLLECTION">コレクション</a></li>
+    </ul>
+    <button class="lang-toggle" id="lang-toggle" onclick="toggleLang()">EN</button>
+  </nav>
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-sub" data-jp="白いケーキの専門店" data-en="White Cake Atelier">白いケーキの専門店</p>
+      <h1 class="hero-title">mi</h1>
+      <p class="hero-desc" data-jp="白は、すべての色を宿す。<br>純粋で、静かで、深い。" data-en="White holds every colour within.<br>Pure, quiet, profound.">白は、すべての色を宿す。<br>純粋で、静かで、深い。</p>
+      <div class="hero-scroll">
+        <span class="scroll-line"></span>
+        <span class="scroll-text" data-jp="スクロール" data-en="SCROLL">SCROLL</span>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img src="images/cake1.jpg" alt="mi" class="hero-img">
+    </div>
+  </section>
+
+  <!-- セクション1: SHIRO -->
+  <section class="product-section" id="section-shiro">
+    <div class="product-inner reverse">
+      <div class="product-img-wrap">
+        <img src="images/cake1.jpg" alt="SHIRO" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">01</p>
+        <h2 class="product-name">SHIRO</h2>
+        <p class="product-name-jp" data-jp="しろ" data-en="White Birthday">しろ</p>
+        <p class="product-desc" data-jp="真っ白なクリームに包まれた、無垢な祝福。ふわふわとした質感の中に隠れた小さな顔が、大切な記念日をそっと彩ります。" data-en="A celebration of purity wrapped in pristine white cream. A tiny face hidden within the delicate texture gently graces your most cherished occasions.">真っ白なクリームに包まれた、無垢な祝福。ふわふわとした質感の中に隠れた小さな顔が、大切な記念日をそっと彩ります。</p>
+        <div class="product-detail">
+          <span data-jp="サイズ：4号〜6号" data-en="Size: 12cm – 18cm">サイズ：4号〜6号</span>
+          <span data-jp="要予約 3日前まで" data-en="Order 3 days in advance">要予約 3日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- セクション2: CARAMEL -->
+  <section class="product-section bg-warm" id="section-caramel">
+    <div class="product-inner">
+      <div class="product-img-wrap">
+        <img src="images/cake2.jpg" alt="CARAMEL" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">02</p>
+        <h2 class="product-name">CARAMEL</h2>
+        <p class="product-name-jp" data-jp="キャラメル" data-en="Caramel Coffee">キャラメル</p>
+        <p class="product-desc" data-jp="芳醇なキャラメルとコーヒーが溶け合う、温かな一瞬。丁寧に絞られたクリームが、秋の午後のような深みをもたらします。" data-en="A warm moment where rich caramel and coffee melt together. Carefully piped cream brings the depth of an autumn afternoon.">芳醇なキャラメルとコーヒーが溶け合う、温かな一瞬。丁寧に絞られたクリームが、秋の午後のような深みをもたらします。</p>
+        <div class="product-detail">
+          <span data-jp="サイズ：5号〜7号" data-en="Size: 15cm – 21cm">サイズ：5号〜7号</span>
+          <span data-jp="要予約 3日前まで" data-en="Order 3 days in advance">要予約 3日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- セクション3: SAKURA -->
+  <section class="product-section" id="section-sakura">
+    <div class="product-inner reverse">
+      <div class="product-img-wrap">
+        <img src="images/cake3.jpg" alt="SAKURA" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">03</p>
+        <h2 class="product-name">SAKURA</h2>
+        <p class="product-name-jp" data-jp="さくら" data-en="Cherry Blossom">さくら</p>
+        <p class="product-desc" data-jp="抹茶の緑に、白い雪が積もる。頂に咲く一輪の桜が、春の訪れを静かに告げる。日本の美意識をそのままケーキに。" data-en="White snow rests upon matcha green. A single cherry blossom at the peak quietly announces the arrival of spring. Japanese aesthetics expressed through cake.">抹茶の緑に、白い雪が積もる。頂に咲く一輪の桜が、春の訪れを静かに告げる。日本の美意識をそのままケーキに。</p>
+        <div class="product-detail">
+          <span data-jp="期間限定：3月〜5月" data-en="Seasonal: March – May">期間限定：3月〜5月</span>
+          <span data-jp="要予約 5日前まで" data-en="Order 5 days in advance">要予約 5日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フルブリードセクション：CITRUS -->
+  <section class="fullbleed-section">
+    <div class="fullbleed-img-wrap">
+      <img src="images/cake4.jpg" alt="CITRUS" class="fullbleed-img reveal">
+    </div>
+    <div class="fullbleed-text reveal-text">
+      <h2 class="fullbleed-name">CITRUS</h2>
+      <p class="fullbleed-desc" data-jp="陽光のように溢れる、黄金の果実。" data-en="Golden fruit, overflowing like sunlight.">陽光のように溢れる、黄金の果実。</p>
+    </div>
+  </section>
+
+  <!-- セクション4: ROSE -->
+  <section class="product-section bg-dark" id="section-rose">
+    <div class="product-inner">
+      <div class="product-img-wrap">
+        <img src="images/cake5.jpg" alt="ROSE" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">04</p>
+        <h2 class="product-name" style="color:#fff">ROSE</h2>
+        <p class="product-name-jp" style="color:rgba(255,255,255,0.5)" data-jp="ローズ" data-en="Red Rose">ローズ</p>
+        <p class="product-desc" style="color:rgba(255,255,255,0.75)" data-jp="深紅のバラが咲き乱れる、情熱のケーキ。ベルベットのような質感と、中に宿る濃厚なチョコレートが、忘れられない記憶を刻みます。" data-en="A passionate cake where deep crimson roses bloom. Velvet texture and rich chocolate within leave an unforgettable memory.">深紅のバラが咲き乱れる、情熱のケーキ。ベルベットのような質感と、中に宿る濃厚なチョコレートが、忘れられない記憶を刻みます。</p>
+        <div class="product-detail" style="border-color:rgba(255,255,255,0.15); color:rgba(255,255,255,0.5)">
+          <span data-jp="バレンタイン限定" data-en="Valentine's Limited">バレンタイン限定</span>
+          <span data-jp="要予約 7日前まで" data-en="Order 7 days in advance">要予約 7日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- セクション5: COLLECTION -->
+  <section class="product-section" id="section-collection">
+    <div class="product-inner reverse">
+      <div class="product-img-wrap">
+        <img src="images/cake6.jpg" alt="COLLECTION" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">05</p>
+        <h2 class="product-name">COLLECTION</h2>
+        <p class="product-name-jp" data-jp="プティフール" data-en="Petit Fours">プティフール</p>
+        <p class="product-desc" data-jp="小さな宝石のような一口サイズのお菓子たち。様々な表情を持つ小さなケーキが、特別なひとときを彩ります。" data-en="Bite-sized jewels of pastry. A collection of miniature cakes with distinct personalities, adorning a special moment.">小さな宝石のような一口サイズのお菓子たち。様々な表情を持つ小さなケーキが、特別なひとときを彩ります。</p>
+        <div class="product-detail">
+          <span data-jp="6個入り / 12個入り" data-en="Box of 6 / Box of 12">6個入り / 12個入り</span>
+          <span data-jp="要予約 2日前まで" data-en="Order 2 days in advance">要予約 2日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- セクション6: BERRY -->
+  <section class="product-section bg-warm" id="section-berry">
+    <div class="product-inner">
+      <div class="product-img-wrap">
+        <img src="images/cake7.jpg" alt="BERRY" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">06</p>
+        <h2 class="product-name">BERRY</h2>
+        <p class="product-name-jp" data-jp="ベリー" data-en="Mixed Berry">ベリー</p>
+        <p class="product-desc" data-jp="白いムースの海に浮かぶ、鮮やかなベリーたち。イチゴ、ブルーベリー、ブラックベリーが織りなす、色彩豊かな夏の情景。" data-en="Vivid berries floating in a sea of white mousse. Strawberries, blueberries and blackberries weave a colourful summer scene.">白いムースの海に浮かぶ、鮮やかなベリーたち。イチゴ、ブルーベリー、ブラックベリーが織りなす、色彩豊かな夏の情景。</p>
+        <div class="product-detail">
+          <span data-jp="サイズ：5号〜7号" data-en="Size: 15cm – 21cm">サイズ：5号〜7号</span>
+          <span data-jp="要予約 3日前まで" data-en="Order 3 days in advance">要予約 3日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フルブリードセクション：LEMON -->
+  <section class="fullbleed-section">
+    <div class="fullbleed-img-wrap">
+      <img src="images/cake8.jpg" alt="LEMON" class="fullbleed-img reveal">
+    </div>
+    <div class="fullbleed-text reveal-text">
+      <h2 class="fullbleed-name">LEMON</h2>
+      <p class="fullbleed-desc" data-jp="白い夏に、レモンの風が吹く。" data-en="A lemon breeze across a white summer.">白い夏に、レモンの風が吹く。</p>
+    </div>
+  </section>
+
+  <!-- セクション7: MANGO -->
+  <section class="product-section">
+    <div class="product-inner reverse">
+      <div class="product-img-wrap">
+        <img src="images/cake9.jpg" alt="MANGO" class="product-img reveal">
+      </div>
+      <div class="product-text reveal-text">
+        <p class="product-label">07</p>
+        <h2 class="product-name">MANGO</h2>
+        <p class="product-name-jp" data-jp="マンゴー" data-en="Mango Tart">マンゴー</p>
+        <p class="product-desc" data-jp="サクサクのタルト生地に、なめらかなクリームとマンゴーのカード。太陽を閉じ込めたような、甘くて爽やかな一品。" data-en="Crisp tart shell filled with smooth cream and mango curd. A piece that captures the sun — sweet and refreshing.">サクサクのタルト生地に、なめらかなクリームとマンゴーのカード。太陽を閉じ込めたような、甘くて爽やかな一品。</p>
+        <div class="product-detail">
+          <span data-jp="期間限定：6月〜9月" data-en="Seasonal: June – September">期間限定：6月〜9月</span>
+          <span data-jp="要予約 2日前まで" data-en="Order 2 days in advance">要予約 2日前まで</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer-logo">mi</div>
+    <p class="footer-tagline" data-jp="白いケーキの専門店" data-en="White Cake Atelier">白いケーキの専門店</p>
+    <div class="footer-divider"></div>
+    <p class="footer-copy">© 2026 mi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
